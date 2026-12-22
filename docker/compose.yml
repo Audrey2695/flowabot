@@ -3,16 +3,16 @@ services:
     image: ghcr.io/leaphant/flowabot:main
     container_name: flowabot
     restart: unless-stopped
-	environment:
-		- BOT_PREFIX=${BOT_PREFIX}
-		- DEBUG={$DEBUG}
-		- DISCORD_CLIENT_ID=${DISCORD_BOT_TOKEN}
-		- DISCORD_BOT_TOKEN=${DISCORD_BOT_TOKEN}
-		- DISCORD_INTENTS=${DISCORD_INTENTS}
-		- OSU_API_KEY=${OSU_API_KEY}
-		- OSU_CLIENT_ID=${OSU_CLIENT_ID}
-		- OSU_CLIENT_SECRET=${OSU_CLIENT_SECRET}
-		- BEATMAP_MIRRORS=${BEATMAP_MIRRORS}
+    environment:
+        - BOT_PREFIX=${BOT_PREFIX}
+        - DEBUG={$DEBUG}
+        - DISCORD_CLIENT_ID=${DISCORD_BOT_TOKEN}
+        - DISCORD_BOT_TOKEN=${DISCORD_BOT_TOKEN}
+        - DISCORD_INTENTS=${DISCORD_INTENTS}
+        - OSU_API_KEY=${OSU_API_KEY}
+        - OSU_CLIENT_ID=${OSU_CLIENT_ID}
+        - OSU_CLIENT_SECRET=${OSU_CLIENT_SECRET}
+        - BEATMAP_MIRRORS=${BEATMAP_MIRRORS}
 
 #   Specify custom locations to cache (optional)
 #     - maps (.osu files)
